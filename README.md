@@ -1,7 +1,7 @@
-# Do looped models self-correct?
+# Looped models can self-correct
 
 Code, data and figure data for the article
-**[Do looped models self-correct?](https://loop-self-correct.aamixsh.chatgpt.site/)** by Aayush Mishra. The work was done with mentorship from OpenAI.
+**[Looped models can self-correct](https://loop-self-correct.aamixsh.chatgpt.site/)** by Aayush Mishra. The work was done with mentorship from OpenAI.
 
 Looped models run the same block of layers several times per token. We edit the state in the first loops and check
 whether the remaining loops undo the edit. Example: removing the refusal direction in both of Dory's loops drops its

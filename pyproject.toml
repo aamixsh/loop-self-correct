@@ -1,7 +1,7 @@
 [project]
 name = "loop-self-correct"
 version = "0.1.0"
-description = "Do looped models self-correct? Code for the article: edits in early loops of looped language models and recovery in later loops"
+description = "Code for the article \"Looped models can self-correct\": edits in early loops of looped language models and recovery in later loops"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.12,<3.13"
