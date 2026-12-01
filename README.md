@@ -17,6 +17,18 @@ expressed are authors' own and do not necessarily reflect those of OpenAI.
 
 Correspondence: amishr24@jhu.edu
 
+## Citation
+
+```bibtex
+@misc{mishra2026loopcorrect,
+  author = {Mishra, Aayush and Khashabi, Daniel and Liu, Anqi and Etinger, Isak},
+  title  = {Looped models can self-correct},
+  year   = {2026},
+  month  = nov,
+  url    = {https://do-looped-models-self-correct.aamixsh.chatgpt.site/}
+}
+```
+
 ## What's here
 
 | Path | Contents |
