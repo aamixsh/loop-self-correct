@@ -12,7 +12,7 @@ Nanbeige, with Qwen3-8B as a non-looped control, across refusal, persona and mat
 
 This work was carried out as part of the Machine Alignment, Transparency & Security (MATS) program (11.0) with
 mentorship from Isak Etinger at OpenAI. We thank MATS for fellowship funding (including compute) and OpenAI for
-providing API credits and ChatGPT Pro. This research used publicly available models and information. The views
+providing additional API credits and ChatGPT Pro. This research used publicly available models and information. The views
 expressed are authors' own and do not necessarily reflect those of OpenAI.
 
 Correspondence: amishr24@jhu.edu
