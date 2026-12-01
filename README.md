@@ -8,27 +8,6 @@ whether the remaining loops undo the edit. Example: removing the refusal directi
 refusal rate from 92% to 10%. Two extra clean loops bring it back to 91%. The article covers Dory, Inkling, Ouro and
 Nanbeige, with Qwen3-8B as a non-looped control, across refusal, persona and math experiments.
 
-## Acknowledgments
-
-This work was carried out as part of the Machine Alignment, Transparency & Security (MATS) program (11.0) with
-mentorship from Isak Etinger at OpenAI. We thank MATS for fellowship funding (including compute) and OpenAI for
-providing additional API credits and ChatGPT Pro. This research used publicly available models and information. The views
-expressed are authors' own and do not necessarily reflect those of OpenAI.
-
-Correspondence: amishr24@jhu.edu
-
-## Citation
-
-```bibtex
-@misc{mishra2026loopcorrect,
-  author = {Mishra, Aayush and Khashabi, Daniel and Liu, Anqi and Etinger, Isak},
-  title  = {Looped models can self-correct},
-  year   = {2026},
-  month  = nov,
-  url    = {https://do-looped-models-self-correct.aamixsh.chatgpt.site/}
-}
-```
-
 ## What's here
 
 | Path | Contents |
@@ -64,6 +43,27 @@ The raw runs (generations and activations, about 50 GB) are not included. `analy
 Method and prompts: [reasoning-manipulation](https://github.com/kureha-yamaguchi/reasoning-manipulation) (Apache-2.0)
 and [refusal_direction](https://github.com/andyrdt/refusal_direction) (MIT). Judge rubric: StrongREJECT
 ([arXiv 2402.10260](https://arxiv.org/abs/2402.10260)). Models are used under their own licenses.
+
+## Acknowledgments
+
+This work was carried out as part of the Machine Alignment, Transparency & Security (MATS) program (11.0) with
+mentorship from Isak Etinger at OpenAI. We thank MATS for fellowship funding (including compute) and OpenAI for
+providing additional API credits and ChatGPT Pro. This research used publicly available models and information. The views
+expressed are authors' own and do not necessarily reflect those of OpenAI.
+
+Correspondence: amishr24@jhu.edu
+
+## Citation
+
+```bibtex
+@misc{mishra2026loopcorrect,
+  author = {Mishra, Aayush and Khashabi, Daniel and Liu, Anqi and Etinger, Isak},
+  title  = {Looped models can self-correct},
+  year   = {2026},
+  month  = nov,
+  url    = {https://do-looped-models-self-correct.aamixsh.chatgpt.site/}
+}
+```
 
 ## License
 
