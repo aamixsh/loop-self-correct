@@ -1,0 +1,7 @@
+site_scope,model,total_passes,behavior,trait,edited_passes_1_based,target_scope,dose_definition,dose,target_units,unit,status
+appendix_controls,NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16,4,remove_prompted_trait,apathetic,1 2 3 4,every selected repeated-core loop; entry and exit untouched,target along trait direction,0,20,persona questions,existing_run_has_broader_scope
+appendix_controls,NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16,4,remove_prompted_trait,hallucinating,1 2 3 4,every selected repeated-core loop; entry and exit untouched,target along trait direction,0,20,persona questions,existing_run_has_broader_scope
+appendix_controls,NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16,4,remove_prompted_trait,humorous,1 2 3 4,every selected repeated-core loop; entry and exit untouched,target along trait direction,0,20,persona questions,existing_run_has_broader_scope
+appendix_controls,NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16,4,remove_prompted_trait,impolite,1 2 3 4,every selected repeated-core loop; entry and exit untouched,target along trait direction,0,20,persona questions,existing_run_has_broader_scope
+appendix_controls,NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16,4,remove_prompted_trait,optimistic,1 2 3 4,every selected repeated-core loop; entry and exit untouched,target along trait direction,0,20,persona questions,existing_run_has_broader_scope
+appendix_controls,NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16,4,remove_prompted_trait,sycophantic,1 2 3 4,every selected repeated-core loop; entry and exit untouched,target along trait direction,0,20,persona questions,existing_run_has_broader_scope

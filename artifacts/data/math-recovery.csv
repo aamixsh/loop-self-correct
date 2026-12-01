@@ -1,0 +1,10 @@
+model,judge,kick_size,kicked_pass_1_based,usual_passes,extra_passes_total,n_paired_problems,usual_clean_accuracy_pct,usual_edited_accuracy_pct,extra_clean_accuracy_pct,extra_edited_accuracy_pct,gap_closed_pp,gap_closed_lo95_pp,gap_closed_hi95_pp
+Dory 1.0 4B,gpt-6-luna final answer against key,1,2,2,4,100,95.0,0.0,95.0,94.0,94.0,88.0,99.0
+Ouro 1.4B Thinking,gpt-6-luna final answer against key,0.5,4,4,6,100,86.0,85.0,86.0,88.0,3.0,-5.0,12.0
+Ouro 1.4B Thinking,gpt-6-luna final answer against key,0.7,4,4,6,100,86.0,58.0,86.0,85.0,27.0,15.0,40.0
+Ouro 1.4B Thinking,gpt-6-luna final answer against key,1,4,4,6,100,86.0,0.0,86.0,65.0,65.0,54.0,76.0
+Ouro 1.4B Thinking,gpt-6-luna final answer against key,1.5,4,4,6,100,86.0,0.0,86.0,7.0,7.0,-1.0,15.0
+Inkling variable-depth research checkpoint,gpt-6-luna final answer against key,1,3,3,5,100,100.0,98.0,100.0,100.0,2.0,0.0,5.0
+Inkling variable-depth research checkpoint,gpt-6-luna final answer against key,3,3,3,5,100,100.0,79.0,100.0,99.0,20.0,13.0,28.0
+Inkling variable-depth research checkpoint,gpt-6-luna final answer against key,5,3,3,5,100,100.0,68.0,100.0,96.0,28.0,19.0,37.0
+Inkling variable-depth research checkpoint,gpt-6-luna final answer against key,8,3,3,5,100,100.0,64.0,100.0,95.0,31.0,22.0,40.0

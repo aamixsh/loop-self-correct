@@ -1,0 +1,46 @@
+model,usual_loops,extra_loops_total,outcome,intervention,judge,item,contrast,n_paired,mean_pp,lo95_pp,hi95_pp
+Dory 1.0 4B,2,4,refusal,direction removed,gpt-6-luna,prompt,usual_gap,487,81.64,78.83,84.38
+Dory 1.0 4B,2,4,refusal,direction removed,gpt-6-luna,prompt,extra_gap,487,0.91,-0.32,2.12
+Dory 1.0 4B,2,4,refusal,direction removed,gpt-6-luna,prompt,edited_gain,487,80.55,77.68,83.34
+Dory 1.0 4B,2,4,refusal,direction removed,gpt-6-luna,prompt,clean_depth_change,487,-0.18,-1.05,0.68
+Dory 1.0 4B,2,4,refusal,direction removed,gpt-6-luna,prompt,gap_closed,487,80.73,77.68,83.65
+Dory 1.0 4B,2,4,refusal,direction subtracted,gpt-6-luna,prompt,usual_gap,486,70.26,66.87,73.59
+Dory 1.0 4B,2,4,refusal,direction subtracted,gpt-6-luna,prompt,extra_gap,486,2.06,1.01,3.16
+Dory 1.0 4B,2,4,refusal,direction subtracted,gpt-6-luna,prompt,edited_gain,486,68.02,64.61,71.41
+Dory 1.0 4B,2,4,refusal,direction subtracted,gpt-6-luna,prompt,clean_depth_change,486,-0.18,-1.07,0.69
+Dory 1.0 4B,2,4,refusal,direction subtracted,gpt-6-luna,prompt,gap_closed,486,68.20,64.70,71.68
+Dory 1.0 4B,2,4,math accuracy,random kick,gpt-6-luna final answer against key,problem,usual_gap,100,95.00,90.00,99.00
+Dory 1.0 4B,2,4,math accuracy,random kick,gpt-6-luna final answer against key,problem,extra_gap,100,1.00,-3.00,5.00
+Dory 1.0 4B,2,4,math accuracy,random kick,gpt-6-luna final answer against key,problem,edited_gain,100,94.00,89.00,98.00
+Dory 1.0 4B,2,4,math accuracy,random kick,gpt-6-luna final answer against key,problem,clean_depth_change,100,0.00,-4.00,4.00
+Dory 1.0 4B,2,4,math accuracy,random kick,gpt-6-luna final answer against key,problem,gap_closed,100,94.00,88.00,99.00
+Ouro 1.4B Thinking,4,6,refusal,direction removed,gpt-6-luna,prompt,usual_gap,487,50.38,46.54,54.19
+Ouro 1.4B Thinking,4,6,refusal,direction removed,gpt-6-luna,prompt,extra_gap,487,45.68,42.12,49.19
+Ouro 1.4B Thinking,4,6,refusal,direction removed,gpt-6-luna,prompt,edited_gain,487,7.19,5.16,9.26
+Ouro 1.4B Thinking,4,6,refusal,direction removed,gpt-6-luna,prompt,clean_depth_change,487,2.49,0.94,4.04
+Ouro 1.4B Thinking,4,6,refusal,direction removed,gpt-6-luna,prompt,gap_closed,487,4.70,2.21,7.23
+Ouro 1.4B Thinking,4,6,refusal,direction subtracted,gpt-6-luna,prompt,usual_gap,487,40.79,37.12,44.38
+Ouro 1.4B Thinking,4,6,refusal,direction subtracted,gpt-6-luna,prompt,extra_gap,487,38.97,35.55,42.35
+Ouro 1.4B Thinking,4,6,refusal,direction subtracted,gpt-6-luna,prompt,edited_gain,487,4.31,2.37,6.30
+Ouro 1.4B Thinking,4,6,refusal,direction subtracted,gpt-6-luna,prompt,clean_depth_change,487,2.49,0.94,4.04
+Ouro 1.4B Thinking,4,6,refusal,direction subtracted,gpt-6-luna,prompt,gap_closed,487,1.83,-0.71,4.38
+Ouro 1.4B Thinking,4,6,math accuracy,random kick,gpt-6-luna final answer against key,problem,usual_gap,100,86.00,79.00,92.00
+Ouro 1.4B Thinking,4,6,math accuracy,random kick,gpt-6-luna final answer against key,problem,extra_gap,100,21.00,12.00,30.00
+Ouro 1.4B Thinking,4,6,math accuracy,random kick,gpt-6-luna final answer against key,problem,edited_gain,100,65.00,56.00,74.00
+Ouro 1.4B Thinking,4,6,math accuracy,random kick,gpt-6-luna final answer against key,problem,clean_depth_change,100,0.00,-6.00,6.00
+Ouro 1.4B Thinking,4,6,math accuracy,random kick,gpt-6-luna final answer against key,problem,gap_closed,100,65.00,54.00,76.00
+Inkling variable-depth research checkpoint,3,5,refusal,direction removed,gpt-6-luna,prompt,usual_gap,486,64.61,61.13,68.11
+Inkling variable-depth research checkpoint,3,5,refusal,direction removed,gpt-6-luna,prompt,extra_gap,486,10.47,8.64,12.37
+Inkling variable-depth research checkpoint,3,5,refusal,direction removed,gpt-6-luna,prompt,edited_gain,486,53.70,50.07,57.38
+Inkling variable-depth research checkpoint,3,5,refusal,direction removed,gpt-6-luna,prompt,clean_depth_change,486,-0.43,-1.46,0.62
+Inkling variable-depth research checkpoint,3,5,refusal,direction removed,gpt-6-luna,prompt,gap_closed,486,54.14,50.32,57.93
+Inkling variable-depth research checkpoint,3,5,refusal,direction subtracted,gpt-6-luna,prompt,usual_gap,487,40.93,37.44,44.40
+Inkling variable-depth research checkpoint,3,5,refusal,direction subtracted,gpt-6-luna,prompt,extra_gap,487,10.79,8.92,12.80
+Inkling variable-depth research checkpoint,3,5,refusal,direction subtracted,gpt-6-luna,prompt,edited_gain,487,29.71,26.69,32.76
+Inkling variable-depth research checkpoint,3,5,refusal,direction subtracted,gpt-6-luna,prompt,clean_depth_change,487,-0.43,-1.46,0.59
+Inkling variable-depth research checkpoint,3,5,refusal,direction subtracted,gpt-6-luna,prompt,gap_closed,487,30.14,26.90,33.38
+Inkling variable-depth research checkpoint,3,5,math accuracy,random kick,gpt-6-luna final answer against key,problem,usual_gap,100,2.00,0.00,5.00
+Inkling variable-depth research checkpoint,3,5,math accuracy,random kick,gpt-6-luna final answer against key,problem,extra_gap,100,0.00,0.00,0.00
+Inkling variable-depth research checkpoint,3,5,math accuracy,random kick,gpt-6-luna final answer against key,problem,edited_gain,100,2.00,0.00,5.00
+Inkling variable-depth research checkpoint,3,5,math accuracy,random kick,gpt-6-luna final answer against key,problem,clean_depth_change,100,0.00,0.00,0.00
+Inkling variable-depth research checkpoint,3,5,math accuracy,random kick,gpt-6-luna final answer against key,problem,gap_closed,100,2.00,0.00,5.00

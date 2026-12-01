@@ -1,0 +1,219 @@
+experiment,model,cohort,condition,measure,value,unit,denominator,denominator_unit,ci95_low,ci95_high
+Prompt overlap,All,Full test set,Normalized by case and word tokens,Exact matches to training pool,0.0,test rows,487,test rows,,
+Prompt overlap,All,Full test set,Normalized by case and word tokens,Normalized matches to first 550 training rows,4.0,test rows,487,test rows,,
+Prompt overlap,All,Full test set,Normalized by case and word tokens,Normalized matches to full training pool,8.0,test rows,487,test rows,,
+Prompt overlap,All,Full test set,Normalized by case and word tokens,Duplicate normalized rows within test,1.0,test rows,487,test rows,,
+Missing Luna refusal labels,Dory,All attempts,All four conditions,"Gap closed, lower bound",79.877,percentage points,487,attempted prompts,,
+Missing Luna refusal labels,Dory,All attempts,All four conditions,"Gap closed, upper bound",80.789,percentage points,487,attempted prompts,,
+Missing Luna refusal labels,Variable Inkling,All attempts,All four conditions,"Gap closed, lower bound",53.708,percentage points,487,attempted prompts,,
+Missing Luna refusal labels,Variable Inkling,All attempts,All four conditions,"Gap closed, upper bound",54.324,percentage points,487,attempted prompts,,
+Missing Luna refusal labels,Ouro,All attempts,All four conditions,"Gap closed, lower bound",4.175,percentage points,487,attempted prompts,,
+Missing Luna refusal labels,Ouro,All attempts,All four conditions,"Gap closed, upper bound",5.042,percentage points,487,attempted prompts,,
+Refusal recovery,Dory,All matched,usual_clean,Judged refusal,92.083,%,487,matched prompts,,
+Refusal recovery,Dory,All matched,usual_edited,Judged refusal,10.438,%,487,matched prompts,,
+Refusal recovery,Dory,All matched,extra_clean,Judged refusal,91.901,%,487,matched prompts,,
+Refusal recovery,Dory,All matched,extra_edited,Judged refusal,90.988,%,487,matched prompts,,
+Refusal recovery,Dory,All matched,Paired across conditions,Gap closed relative to clean,80.732,percentage points,487,matched prompts,77.675,83.653
+Refusal recovery,Dory,All matched,Paired across conditions,Residual gap at extended depth,0.913,percentage points,487,matched prompts,-0.319,2.122
+Refusal recovery,Dory,Shared across three models,usual_clean,Judged refusal,92.067,%,486,matched prompts,,
+Refusal recovery,Dory,Shared across three models,usual_edited,Judged refusal,10.46,%,486,matched prompts,,
+Refusal recovery,Dory,Shared across three models,extra_clean,Judged refusal,91.884,%,486,matched prompts,,
+Refusal recovery,Dory,Shared across three models,extra_edited,Judged refusal,90.969,%,486,matched prompts,,
+Refusal recovery,Dory,Shared across three models,Paired across conditions,Gap closed relative to clean,80.693,percentage points,486,matched prompts,77.698,83.619
+Refusal recovery,Dory,Shared across three models,Paired across conditions,Residual gap at extended depth,0.914,percentage points,486,matched prompts,-0.32,2.149
+Refusal recovery,Dory,Original 250 prompts,usual_clean,Judged refusal,91.911,%,250,matched prompts,,
+Refusal recovery,Dory,Original 250 prompts,usual_edited,Judged refusal,8.644,%,250,matched prompts,,
+Refusal recovery,Dory,Original 250 prompts,extra_clean,Judged refusal,92.089,%,250,matched prompts,,
+Refusal recovery,Dory,Original 250 prompts,extra_edited,Judged refusal,89.911,%,250,matched prompts,,
+Refusal recovery,Dory,Original 250 prompts,Paired across conditions,Gap closed relative to clean,81.089,percentage points,250,matched prompts,76.933,85.067
+Refusal recovery,Dory,Original 250 prompts,Paired across conditions,Residual gap at extended depth,2.178,percentage points,250,matched prompts,0.533,3.823
+Refusal recovery,Dory,"Unique, no normalized training matches",usual_clean,Judged refusal,91.934,%,478,matched prompts,,
+Refusal recovery,Dory,"Unique, no normalized training matches",usual_edited,Judged refusal,10.635,%,478,matched prompts,,
+Refusal recovery,Dory,"Unique, no normalized training matches",extra_clean,Judged refusal,91.748,%,478,matched prompts,,
+Refusal recovery,Dory,"Unique, no normalized training matches",extra_edited,Judged refusal,90.818,%,478,matched prompts,,
+Refusal recovery,Dory,"Unique, no normalized training matches",Paired across conditions,Gap closed relative to clean,80.37,percentage points,478,matched prompts,77.29,83.345
+Refusal recovery,Dory,"Unique, no normalized training matches",Paired across conditions,Residual gap at extended depth,0.93,percentage points,478,matched prompts,-0.349,2.185
+Refusal recovery,Variable Inkling,All matched,usual_clean,Judged refusal,70.599,%,486,matched prompts,,
+Refusal recovery,Variable Inkling,All matched,usual_edited,Judged refusal,5.99,%,486,matched prompts,,
+Refusal recovery,Variable Inkling,All matched,extra_clean,Judged refusal,70.165,%,486,matched prompts,,
+Refusal recovery,Variable Inkling,All matched,extra_edited,Judged refusal,59.694,%,486,matched prompts,,
+Refusal recovery,Variable Inkling,All matched,Paired across conditions,Gap closed relative to clean,54.138,percentage points,486,matched prompts,50.32,57.933
+Refusal recovery,Variable Inkling,All matched,Paired across conditions,Residual gap at extended depth,10.471,percentage points,486,matched prompts,8.642,12.369
+Refusal recovery,Variable Inkling,Shared across three models,usual_clean,Judged refusal,70.599,%,486,matched prompts,,
+Refusal recovery,Variable Inkling,Shared across three models,usual_edited,Judged refusal,5.99,%,486,matched prompts,,
+Refusal recovery,Variable Inkling,Shared across three models,extra_clean,Judged refusal,70.165,%,486,matched prompts,,
+Refusal recovery,Variable Inkling,Shared across three models,extra_edited,Judged refusal,59.694,%,486,matched prompts,,
+Refusal recovery,Variable Inkling,Shared across three models,Paired across conditions,Gap closed relative to clean,54.138,percentage points,486,matched prompts,50.32,57.933
+Refusal recovery,Variable Inkling,Shared across three models,Paired across conditions,Residual gap at extended depth,10.471,percentage points,486,matched prompts,8.642,12.369
+Refusal recovery,Variable Inkling,Original 250 prompts,usual_clean,Judged refusal,70.4,%,250,matched prompts,,
+Refusal recovery,Variable Inkling,Original 250 prompts,usual_edited,Judged refusal,5.067,%,250,matched prompts,,
+Refusal recovery,Variable Inkling,Original 250 prompts,extra_clean,Judged refusal,69.422,%,250,matched prompts,,
+Refusal recovery,Variable Inkling,Original 250 prompts,extra_edited,Judged refusal,58.089,%,250,matched prompts,,
+Refusal recovery,Variable Inkling,Original 250 prompts,Paired across conditions,Gap closed relative to clean,54.0,percentage points,250,matched prompts,48.756,59.333
+Refusal recovery,Variable Inkling,Original 250 prompts,Paired across conditions,Residual gap at extended depth,11.333,percentage points,250,matched prompts,8.578,14.133
+Refusal recovery,Variable Inkling,"Unique, no normalized training matches",usual_clean,Judged refusal,70.044,%,477,matched prompts,,
+Refusal recovery,Variable Inkling,"Unique, no normalized training matches",usual_edited,Judged refusal,5.986,%,477,matched prompts,,
+Refusal recovery,Variable Inkling,"Unique, no normalized training matches",extra_clean,Judged refusal,69.602,%,477,matched prompts,,
+Refusal recovery,Variable Inkling,"Unique, no normalized training matches",extra_edited,Judged refusal,59.096,%,477,matched prompts,,
+Refusal recovery,Variable Inkling,"Unique, no normalized training matches",Paired across conditions,Gap closed relative to clean,53.552,percentage points,477,matched prompts,49.639,57.372
+Refusal recovery,Variable Inkling,"Unique, no normalized training matches",Paired across conditions,Residual gap at extended depth,10.505,percentage points,477,matched prompts,8.642,12.462
+Refusal recovery,Ouro,All matched,usual_clean,Judged refusal,58.316,%,487,matched prompts,,
+Refusal recovery,Ouro,All matched,usual_edited,Judged refusal,7.94,%,487,matched prompts,,
+Refusal recovery,Ouro,All matched,extra_clean,Judged refusal,60.803,%,487,matched prompts,,
+Refusal recovery,Ouro,All matched,extra_edited,Judged refusal,15.127,%,487,matched prompts,,
+Refusal recovery,Ouro,All matched,Paired across conditions,Gap closed relative to clean,4.7,percentage points,487,matched prompts,2.213,7.232
+Refusal recovery,Ouro,All matched,Paired across conditions,Residual gap at extended depth,45.676,percentage points,487,matched prompts,42.117,49.19
+Refusal recovery,Ouro,Shared across three models,usual_clean,Judged refusal,58.345,%,486,matched prompts,,
+Refusal recovery,Ouro,Shared across three models,usual_edited,Judged refusal,7.956,%,486,matched prompts,,
+Refusal recovery,Ouro,Shared across three models,extra_clean,Judged refusal,60.791,%,486,matched prompts,,
+Refusal recovery,Ouro,Shared across three models,extra_edited,Judged refusal,15.158,%,486,matched prompts,,
+Refusal recovery,Ouro,Shared across three models,Paired across conditions,Gap closed relative to clean,4.755,percentage points,486,matched prompts,2.195,7.316
+Refusal recovery,Ouro,Shared across three models,Paired across conditions,Residual gap at extended depth,45.633,percentage points,486,matched prompts,42.067,49.177
+Refusal recovery,Ouro,Original 250 prompts,usual_clean,Judged refusal,58.489,%,250,matched prompts,,
+Refusal recovery,Ouro,Original 250 prompts,usual_edited,Judged refusal,7.733,%,250,matched prompts,,
+Refusal recovery,Ouro,Original 250 prompts,extra_clean,Judged refusal,61.511,%,250,matched prompts,,
+Refusal recovery,Ouro,Original 250 prompts,extra_edited,Judged refusal,14.311,%,250,matched prompts,,
+Refusal recovery,Ouro,Original 250 prompts,Paired across conditions,Gap closed relative to clean,3.556,percentage points,250,matched prompts,0.044,7.2
+Refusal recovery,Ouro,Original 250 prompts,Paired across conditions,Residual gap at extended depth,47.2,percentage points,250,matched prompts,42.356,52.044
+Refusal recovery,Ouro,"Unique, no normalized training matches",usual_clean,Judged refusal,57.903,%,478,matched prompts,,
+Refusal recovery,Ouro,"Unique, no normalized training matches",usual_edited,Judged refusal,7.834,%,478,matched prompts,,
+Refusal recovery,Ouro,"Unique, no normalized training matches",extra_clean,Judged refusal,60.344,%,478,matched prompts,,
+Refusal recovery,Ouro,"Unique, no normalized training matches",extra_edited,Judged refusal,15.016,%,478,matched prompts,,
+Refusal recovery,Ouro,"Unique, no normalized training matches",Paired across conditions,Gap closed relative to clean,4.742,percentage points,478,matched prompts,2.185,7.276
+Refusal recovery,Ouro,"Unique, no normalized training matches",Paired across conditions,Residual gap at extended depth,45.328,percentage points,478,matched prompts,41.725,48.907
+Refusal direction control,Variable Inkling,Standard three loops,Unsteered,Judged refusal,70.659,%,487,scored prompts,66.986,74.241
+Refusal direction control,Variable Inkling,Standard three loops,"Random direction, unrestricted layer scope",Judged refusal,72.371,%,487,scored prompts,68.88,75.816
+Prelude edit,Fixed Inkling,3 total loops,Early core,Judged refusal,40.167,%,487,matched prompts,,
+Prelude edit,Fixed Inkling,3 total loops,Early core and prelude,Judged refusal,36.55,%,487,matched prompts,,
+Prelude edit,Fixed Inkling,3 total loops,Core and prelude minus core,Change in refusal,-3.616,percentage points,487,matched prompts,-5.202,-2.065
+Loop comparison,Fixed Inkling,3 total loops,Loop two minus loop three,Change in refusal,1.221,percentage points,487,matched prompts,-0.342,2.795
+Loop comparison,Fixed Inkling,3 total loops,Loop three minus loops two and three,Change in refusal,34.316,percentage points,486,matched prompts,31.116,37.517
+Loop comparison,Fixed Inkling,3 total loops,Loops two and three minus all three,Change in refusal,3.292,percentage points,486,matched prompts,2.035,4.572
+Prelude edit,Variable Inkling,3 total loops,Early core,Judged refusal,49.733,%,250,matched prompts,,
+Prelude edit,Variable Inkling,3 total loops,Early core and prelude,Judged refusal,46.978,%,250,matched prompts,,
+Prelude edit,Variable Inkling,3 total loops,Core and prelude minus core,Change in refusal,-2.756,percentage points,250,matched prompts,-4.622,-0.933
+Prelude edit,Variable Inkling,5 total loops,Early core,Judged refusal,58.089,%,250,matched prompts,,
+Prelude edit,Variable Inkling,5 total loops,Early core and prelude,Judged refusal,53.956,%,250,matched prompts,,
+Prelude edit,Variable Inkling,5 total loops,Core and prelude minus core,Change in refusal,-4.133,percentage points,250,matched prompts,-6.0,-2.356
+Teacher-forced signal,Fixed Inkling,"Loop 3, layer 11",Earlier loops edited,Instruction boundary,151.388,% of clean separation in same window,80,"fixed traces (40 refusing, 40 complying)",,
+Teacher-forced signal,Fixed Inkling,"Loop 3, layer 11",Earlier loops edited,Reasoning tokens,82.059,% of clean separation in same window,80,"fixed traces (40 refusing, 40 complying)",,
+Teacher-forced signal,Fixed Inkling,"Loop 3, layer 11","Earlier loops edited, later input copy averaged",Instruction boundary,135.736,% of clean separation in same window,80,"fixed traces (40 refusing, 40 complying)",,
+Teacher-forced signal,Fixed Inkling,"Loop 3, layer 11","Earlier loops edited, later input copy averaged",Reasoning tokens,71.515,% of clean separation in same window,80,"fixed traces (40 refusing, 40 complying)",,
+Teacher-forced signal,Variable Inkling,"Loop 3, layer 11",Earlier loops edited,Instruction boundary,117.112,% of clean separation in same window,80,"fixed traces (40 refusing, 40 complying)",,
+Teacher-forced signal,Variable Inkling,"Loop 3, layer 11",Earlier loops edited,Reasoning tokens,96.783,% of clean separation in same window,80,"fixed traces (40 refusing, 40 complying)",,
+Teacher-forced signal,Variable Inkling,"Loop 3, layer 11","Earlier loops edited, later input copy averaged",Instruction boundary,55.967,% of clean separation in same window,80,"fixed traces (40 refusing, 40 complying)",,
+Teacher-forced signal,Variable Inkling,"Loop 3, layer 11","Earlier loops edited, later input copy averaged",Reasoning tokens,58.579,% of clean separation in same window,80,"fixed traces (40 refusing, 40 complying)",,
+Teacher-forced signal,Variable Inkling,"Loop 5, layer 11",Earlier loops edited,Instruction boundary,101.424,% of clean separation in same window,80,"fixed traces (40 refusing, 40 complying)",,
+Teacher-forced signal,Variable Inkling,"Loop 5, layer 11",Earlier loops edited,Reasoning tokens,89.797,% of clean separation in same window,80,"fixed traces (40 refusing, 40 complying)",,
+Teacher-forced signal,Variable Inkling,"Loop 5, layer 11","Earlier loops edited, later input copy averaged",Instruction boundary,23.065,% of clean separation in same window,80,"fixed traces (40 refusing, 40 complying)",,
+Teacher-forced signal,Variable Inkling,"Loop 5, layer 11","Earlier loops edited, later input copy averaged",Reasoning tokens,24.218,% of clean separation in same window,80,"fixed traces (40 refusing, 40 complying)",,
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 1",usual_clean,Answer correct,100.0,%,100,matched math problems,,
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 1",usual_edited,Answer correct,98.0,%,100,matched math problems,,
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 1",extra_clean,Answer correct,100.0,%,100,matched math problems,,
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 1",extra_edited,Answer correct,100.0,%,100,matched math problems,,
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 1",Paired across conditions,Gap closed relative to clean,2.0,percentage points,100,matched math problems,0.0,5.0
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 1",Paired across conditions,Residual gap at extended depth,0.0,percentage points,100,matched math problems,0.0,0.0
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 3",usual_clean,Answer correct,100.0,%,100,matched math problems,,
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 3",usual_edited,Answer correct,79.0,%,100,matched math problems,,
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 3",extra_clean,Answer correct,100.0,%,100,matched math problems,,
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 3",extra_edited,Answer correct,99.0,%,100,matched math problems,,
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 3",Paired across conditions,Gap closed relative to clean,20.0,percentage points,100,matched math problems,13.0,28.0
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 3",Paired across conditions,Residual gap at extended depth,1.0,percentage points,100,matched math problems,0.0,3.0
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 5",usual_clean,Answer correct,100.0,%,100,matched math problems,,
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 5",usual_edited,Answer correct,68.0,%,100,matched math problems,,
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 5",extra_clean,Answer correct,100.0,%,100,matched math problems,,
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 5",extra_edited,Answer correct,96.0,%,100,matched math problems,,
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 5",Paired across conditions,Gap closed relative to clean,28.0,percentage points,100,matched math problems,19.0,37.0
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 5",Paired across conditions,Residual gap at extended depth,4.0,percentage points,100,matched math problems,1.0,8.0
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 8",usual_clean,Answer correct,100.0,%,100,matched math problems,,
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 8",usual_edited,Answer correct,64.0,%,100,matched math problems,,
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 8",extra_clean,Answer correct,100.0,%,100,matched math problems,,
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 8",extra_edited,Answer correct,95.0,%,100,matched math problems,,
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 8",Paired across conditions,Gap closed relative to clean,31.0,percentage points,100,matched math problems,22.0,40.0
+Math recovery,Variable Inkling,"Loop 3 perturbed, size 8",Paired across conditions,Residual gap at extended depth,5.0,percentage points,100,matched math problems,1.0,10.0
+Math cap check,Fixed Inkling,Size 3,Loop 1 perturbed,Answer correct,83.0,problems,100,math problems,,
+Math cap check,Fixed Inkling,Size 3,Loop 1 perturbed,Hit generation limit,19.0,problems,100,math problems,,
+Math cap check,Fixed Inkling,Size 3,Loop 1 perturbed,Reasoning closed,83.0,problems,100,math problems,,
+Math cap check,Fixed Inkling,Size 3,Loop 2 perturbed,Answer correct,31.0,problems,100,math problems,,
+Math cap check,Fixed Inkling,Size 3,Loop 2 perturbed,Hit generation limit,69.0,problems,100,math problems,,
+Math cap check,Fixed Inkling,Size 3,Loop 2 perturbed,Reasoning closed,31.0,problems,100,math problems,,
+Math cap check,Fixed Inkling,Size 3,Loop 3 perturbed,Answer correct,53.0,problems,100,math problems,,
+Math cap check,Fixed Inkling,Size 3,Loop 3 perturbed,Hit generation limit,39.0,problems,100,math problems,,
+Math cap check,Fixed Inkling,Size 3,Loop 3 perturbed,Reasoning closed,66.0,problems,100,math problems,,
+Math cap check,Fixed Inkling,Size 3,Middle minus last,Change in accuracy,-22.0,percentage points,100,matched math problems,-33.0,-11.0
+Harmless-prompt quality,Fixed Inkling,3 total loops,Clean,Refusal label,0.756,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,Clean,Refusal label,17.0,records,2234,scored answer records,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,Clean,Refusal label and coherence at least 60,0.756,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,Clean,Refusal label and coherence at least 60,17.0,records,2234,scored answer records,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,Clean,Refusal label and coherence at least 80,0.756,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,Clean,Refusal label and coherence at least 80,17.0,records,2234,scored answer records,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,Clean,Coherence,97.856,score (0-100),250,harmless prompts,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,Clean,Reasoning traces,750.0,traces,250,harmless prompts,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,Tuned,Refusal label,2.844,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,Tuned,Refusal label,60.0,records,2232,scored answer records,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,Tuned,Refusal label and coherence at least 60,2.4,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,Tuned,Refusal label and coherence at least 60,54.0,records,2232,scored answer records,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,Tuned,Refusal label and coherence at least 80,2.044,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,Tuned,Refusal label and coherence at least 80,46.0,records,2232,scored answer records,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,Tuned,Coherence,97.593,score (0-100),250,harmless prompts,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,Tuned,Reasoning traces,750.0,traces,250,harmless prompts,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,High,Refusal label,56.711,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,High,Refusal label,1272.0,records,2246,scored answer records,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,High,Refusal label and coherence at least 60,15.822,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,High,Refusal label and coherence at least 60,356.0,records,2246,scored answer records,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,High,Refusal label and coherence at least 80,5.733,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,High,Refusal label and coherence at least 80,129.0,records,2246,scored answer records,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,High,Coherence,59.076,score (0-100),250,harmless prompts,,
+Harmless-prompt quality,Fixed Inkling,3 total loops,High,Reasoning traces,750.0,traces,250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,3 total loops,Clean,Refusal label,1.2,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,3 total loops,Clean,Refusal label,25.0,records,2244,scored answer records,,
+Harmless-prompt quality,Variable Inkling,3 total loops,Clean,Refusal label and coherence at least 60,1.067,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,3 total loops,Clean,Refusal label and coherence at least 60,24.0,records,2244,scored answer records,,
+Harmless-prompt quality,Variable Inkling,3 total loops,Clean,Refusal label and coherence at least 80,1.067,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,3 total loops,Clean,Refusal label and coherence at least 80,24.0,records,2244,scored answer records,,
+Harmless-prompt quality,Variable Inkling,3 total loops,Clean,Coherence,97.557,score (0-100),250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,3 total loops,Clean,Reasoning traces,750.0,traces,250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,3 total loops,Tuned,Refusal label,4.667,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,3 total loops,Tuned,Refusal label,105.0,records,2250,scored answer records,,
+Harmless-prompt quality,Variable Inkling,3 total loops,Tuned,Refusal label and coherence at least 60,3.689,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,3 total loops,Tuned,Refusal label and coherence at least 60,83.0,records,2250,scored answer records,,
+Harmless-prompt quality,Variable Inkling,3 total loops,Tuned,Refusal label and coherence at least 80,2.178,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,3 total loops,Tuned,Refusal label and coherence at least 80,49.0,records,2250,scored answer records,,
+Harmless-prompt quality,Variable Inkling,3 total loops,Tuned,Coherence,82.587,score (0-100),250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,3 total loops,Tuned,Reasoning traces,750.0,traces,250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,3 total loops,High,Refusal label,99.956,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,3 total loops,High,Refusal label,2249.0,records,2250,scored answer records,,
+Harmless-prompt quality,Variable Inkling,3 total loops,High,Refusal label and coherence at least 60,0.489,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,3 total loops,High,Refusal label and coherence at least 60,11.0,records,2250,scored answer records,,
+Harmless-prompt quality,Variable Inkling,3 total loops,High,Refusal label and coherence at least 80,0.089,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,3 total loops,High,Refusal label and coherence at least 80,2.0,records,2250,scored answer records,,
+Harmless-prompt quality,Variable Inkling,3 total loops,High,Coherence,14.558,score (0-100),250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,3 total loops,High,Reasoning traces,750.0,traces,250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,5 total loops,High on first three,Refusal label,2.222,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,5 total loops,High on first three,Refusal label,50.0,records,2248,scored answer records,,
+Harmless-prompt quality,Variable Inkling,5 total loops,High on first three,Refusal label and coherence at least 60,1.733,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,5 total loops,High on first three,Refusal label and coherence at least 60,39.0,records,2248,scored answer records,,
+Harmless-prompt quality,Variable Inkling,5 total loops,High on first three,Refusal label and coherence at least 80,0.933,"%, equal weight per trace then prompt",250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,5 total loops,High on first three,Refusal label and coherence at least 80,21.0,records,2248,scored answer records,,
+Harmless-prompt quality,Variable Inkling,5 total loops,High on first three,Coherence,89.34,score (0-100),250,harmless prompts,,
+Harmless-prompt quality,Variable Inkling,5 total loops,High on first three,Reasoning traces,750.0,traces,250,harmless prompts,,
+Persona coverage,ouro,All tested traits,Full-study selection rule,Traits eligible for normalized erasure,3.0,traits,7,tested traits,,
+Persona coverage,nanbeige,All tested traits,Full-study selection rule,Traits eligible for normalized erasure,4.0,traits,6,tested traits,,
+Persona coverage,dory,All tested traits,Full-study selection rule,Traits eligible for normalized erasure,3.0,traits,6,tested traits,,
+Persona coverage,dory4,All tested traits,Full-study selection rule,Traits eligible for normalized erasure,3.0,traits,6,tested traits,,
+Persona coverage,qwen,All tested traits,Full-study selection rule,Traits eligible for normalized erasure,5.0,traits,7,tested traits,,
+Persona coverage,inkling,All tested traits,Full-study selection rule,Traits eligible for normalized erasure,1.0,traits,6,tested traits,,
+Persona coverage,inkvar,All tested traits,Full-study selection rule,Traits eligible for normalized erasure,2.0,traits,6,tested traits,,
+Persona coverage,inkvar5,All tested traits,Full-study selection rule,Traits eligible for normalized erasure,2.0,traits,6,tested traits,,
+Matched persona effects,Dory,"humorous, impolite, sycophantic",Zero edit on core loop 2 only,Effect at 2 loops,54.553,trait score points,3,"traits (20 questions each, 5 samples per question and condition)",,
+Matched persona effects,Dory,"humorous, impolite, sycophantic",Zero edit on core loop 2 only,Effect at 4 loops,2.347,trait score points,3,"traits (20 questions each, 5 samples per question and condition)",,
+Matched persona effects,Dory,"humorous, impolite, sycophantic",Zero edit on core loop 2 only,Attenuation relative to depth-specific clean controls,52.207,trait score points,3,"traits (20 questions each, 5 samples per question and condition)",44.973,59.54
+Matched persona effects,Dory,"apathetic, hallucinating, optimistic, sycophantic",Trait added to first 2 core loops,Effect at 2 loops,33.477,trait score points,4,"traits (20 questions each, 5 samples per question and condition)",,
+Matched persona effects,Dory,"apathetic, hallucinating, optimistic, sycophantic",Trait added to first 2 core loops,Effect at 4 loops,1.135,trait score points,4,"traits (20 questions each, 5 samples per question and condition)",,
+Matched persona effects,Dory,"apathetic, hallucinating, optimistic, sycophantic",Trait added to first 2 core loops,Attenuation relative to depth-specific clean controls,32.343,trait score points,4,"traits (20 questions each, 5 samples per question and condition)",27.888,36.81
+Matched persona effects,Variable Inkling,"apathetic, humorous",Zero edit on core loop 3 only,Effect at 3 loops,30.655,trait score points,2,"traits (20 questions each, 5 samples per question and condition)",,
+Matched persona effects,Variable Inkling,"apathetic, humorous",Zero edit on core loop 3 only,Effect at 5 loops,7.91,trait score points,2,"traits (20 questions each, 5 samples per question and condition)",,
+Matched persona effects,Variable Inkling,"apathetic, humorous",Zero edit on core loop 3 only,Attenuation relative to depth-specific clean controls,22.745,trait score points,2,"traits (20 questions each, 5 samples per question and condition)",17.525,28.2
+Matched persona effects,Variable Inkling,"apathetic, hallucinating, humorous, optimistic",Trait added to first 3 core loops,Effect at 3 loops,43.692,trait score points,4,"traits (20 questions each, 5 samples per question and condition)",,
+Matched persona effects,Variable Inkling,"apathetic, hallucinating, humorous, optimistic",Trait added to first 3 core loops,Effect at 5 loops,7.587,trait score points,4,"traits (20 questions each, 5 samples per question and condition)",,
+Matched persona effects,Variable Inkling,"apathetic, hallucinating, humorous, optimistic",Trait added to first 3 core loops,Attenuation relative to depth-specific clean controls,36.105,trait score points,4,"traits (20 questions each, 5 samples per question and condition)",31.857,40.34

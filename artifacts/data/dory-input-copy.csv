@@ -1,0 +1,6 @@
+condition,signal_pct,next_token_nll
+Unedited,100.000000,0.372328
+Usual copy,104.108991,0.374987
+Refusal component held constant,97.784806,0.375732
+Random component held constant,104.114513,0.374760
+Copy omitted,75.360194,2.792376

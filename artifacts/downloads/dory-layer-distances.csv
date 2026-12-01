@@ -1,0 +1,641 @@
+experiment,run,loop,shared_sublayer,median_unit_state_distance_to_matching_layer_in_unedited_loop4
+Refusal ablation,clean,1,1,0.249853648
+Refusal ablation,clean,1,2,0.19579991
+Refusal ablation,clean,1,3,0.211140856
+Refusal ablation,clean,1,4,0.179068618
+Refusal ablation,clean,1,5,0.180385023
+Refusal ablation,clean,1,6,0.166727096
+Refusal ablation,clean,1,7,0.138302684
+Refusal ablation,clean,1,8,0.0925044976
+Refusal ablation,clean,1,9,0.122644614
+Refusal ablation,clean,1,10,0.0952539518
+Refusal ablation,clean,1,11,0.106001396
+Refusal ablation,clean,1,12,0.100200947
+Refusal ablation,clean,1,13,0.109802157
+Refusal ablation,clean,1,14,0.105180047
+Refusal ablation,clean,1,15,0.111170921
+Refusal ablation,clean,1,16,0.0752361156
+Refusal ablation,clean,1,17,0.1276327
+Refusal ablation,clean,1,18,0.0767446421
+Refusal ablation,clean,1,19,0.116757054
+Refusal ablation,clean,1,20,0.0827238858
+Refusal ablation,clean,1,21,0.101280957
+Refusal ablation,clean,1,22,0.0851774365
+Refusal ablation,clean,1,23,0.0837418959
+Refusal ablation,clean,1,24,0.0716685429
+Refusal ablation,clean,1,25,0.0815622956
+Refusal ablation,clean,1,26,0.0693770237
+Refusal ablation,clean,1,27,0.0878912024
+Refusal ablation,clean,1,28,0.067379605
+Refusal ablation,clean,1,29,0.0869172476
+Refusal ablation,clean,1,30,0.0830689557
+Refusal ablation,clean,1,31,0.0839561038
+Refusal ablation,clean,1,32,0.0824677274
+Refusal ablation,clean,1,33,0.0820530541
+Refusal ablation,clean,1,34,0.0655308664
+Refusal ablation,clean,1,35,0.0825497955
+Refusal ablation,clean,1,36,0.0699248314
+Refusal ablation,clean,1,37,0.0814828426
+Refusal ablation,clean,1,38,0.0689976178
+Refusal ablation,clean,1,39,0.0678197779
+Refusal ablation,clean,1,40,0.0134837786
+Refusal ablation,clean,2,1,0.0213511605
+Refusal ablation,clean,2,2,0.0191723155
+Refusal ablation,clean,2,3,0.0214565238
+Refusal ablation,clean,2,4,0.0189312249
+Refusal ablation,clean,2,5,0.0200236356
+Refusal ablation,clean,2,6,0.0190979894
+Refusal ablation,clean,2,7,0.0166280661
+Refusal ablation,clean,2,8,0.0119636641
+Refusal ablation,clean,2,9,0.0163158346
+Refusal ablation,clean,2,10,0.0131231574
+Refusal ablation,clean,2,11,0.0148355747
+Refusal ablation,clean,2,12,0.0144063509
+Refusal ablation,clean,2,13,0.0160825877
+Refusal ablation,clean,2,14,0.0156138744
+Refusal ablation,clean,2,15,0.0170525182
+Refusal ablation,clean,2,16,0.0118312091
+Refusal ablation,clean,2,17,0.0204223935
+Refusal ablation,clean,2,18,0.0123864878
+Refusal ablation,clean,2,19,0.0192894656
+Refusal ablation,clean,2,20,0.0139710749
+Refusal ablation,clean,2,21,0.0174633097
+Refusal ablation,clean,2,22,0.0150087597
+Refusal ablation,clean,2,23,0.0154181714
+Refusal ablation,clean,2,24,0.0134909353
+Refusal ablation,clean,2,25,0.0155404666
+Refusal ablation,clean,2,26,0.0135017252
+Refusal ablation,clean,2,27,0.0171855474
+Refusal ablation,clean,2,28,0.0134404115
+Refusal ablation,clean,2,29,0.0174345402
+Refusal ablation,clean,2,30,0.0168416267
+Refusal ablation,clean,2,31,0.0174550517
+Refusal ablation,clean,2,32,0.0172646437
+Refusal ablation,clean,2,33,0.0173689984
+Refusal ablation,clean,2,34,0.0142239658
+Refusal ablation,clean,2,35,0.017959591
+Refusal ablation,clean,2,36,0.0155477049
+Refusal ablation,clean,2,37,0.0183335645
+Refusal ablation,clean,2,38,0.0161178429
+Refusal ablation,clean,2,39,0.0161457481
+Refusal ablation,clean,2,40,0.00329283276
+Refusal ablation,clean,3,1,0.00607481785
+Refusal ablation,clean,3,2,0.00653480762
+Refusal ablation,clean,3,3,0.00747745764
+Refusal ablation,clean,3,4,0.00720929424
+Refusal ablation,clean,3,5,0.00776288821
+Refusal ablation,clean,3,6,0.00791487331
+Refusal ablation,clean,3,7,0.00718906638
+Refusal ablation,clean,3,8,0.00567198475
+Refusal ablation,clean,3,9,0.00772913499
+Refusal ablation,clean,3,10,0.00666490244
+Refusal ablation,clean,3,11,0.00745354174
+Refusal ablation,clean,3,12,0.00748411613
+Refusal ablation,clean,3,13,0.0083117811
+Refusal ablation,clean,3,14,0.00817523245
+Refusal ablation,clean,3,15,0.00921521056
+Refusal ablation,clean,3,16,0.0064015463
+Refusal ablation,clean,3,17,0.0112224529
+Refusal ablation,clean,3,18,0.0068098621
+Refusal ablation,clean,3,19,0.0108162346
+Refusal ablation,clean,3,20,0.00805179682
+Refusal ablation,clean,3,21,0.0100042438
+Refusal ablation,clean,3,22,0.0088684354
+Refusal ablation,clean,3,23,0.00913544139
+Refusal ablation,clean,3,24,0.00818096008
+Refusal ablation,clean,3,25,0.00942793349
+Refusal ablation,clean,3,26,0.00834356667
+Refusal ablation,clean,3,27,0.0105309947
+Refusal ablation,clean,3,28,0.00834892597
+Refusal ablation,clean,3,29,0.0108724344
+Refusal ablation,clean,3,30,0.0105782002
+Refusal ablation,clean,3,31,0.0110250521
+Refusal ablation,clean,3,32,0.0109758377
+Refusal ablation,clean,3,33,0.0111102965
+Refusal ablation,clean,3,34,0.00931462971
+Refusal ablation,clean,3,35,0.0116612609
+Refusal ablation,clean,3,36,0.0102871438
+Refusal ablation,clean,3,37,0.0119894841
+Refusal ablation,clean,3,38,0.010615502
+Refusal ablation,clean,3,39,0.0108400234
+Refusal ablation,clean,3,40,0.00220414286
+Refusal ablation,clean,4,1,0
+Refusal ablation,clean,4,2,0
+Refusal ablation,clean,4,3,0
+Refusal ablation,clean,4,4,0
+Refusal ablation,clean,4,5,0
+Refusal ablation,clean,4,6,0
+Refusal ablation,clean,4,7,0
+Refusal ablation,clean,4,8,0
+Refusal ablation,clean,4,9,0
+Refusal ablation,clean,4,10,0
+Refusal ablation,clean,4,11,0
+Refusal ablation,clean,4,12,0
+Refusal ablation,clean,4,13,0
+Refusal ablation,clean,4,14,0
+Refusal ablation,clean,4,15,0
+Refusal ablation,clean,4,16,0
+Refusal ablation,clean,4,17,0
+Refusal ablation,clean,4,18,0
+Refusal ablation,clean,4,19,0
+Refusal ablation,clean,4,20,0
+Refusal ablation,clean,4,21,0
+Refusal ablation,clean,4,22,0
+Refusal ablation,clean,4,23,0
+Refusal ablation,clean,4,24,0
+Refusal ablation,clean,4,25,0
+Refusal ablation,clean,4,26,0
+Refusal ablation,clean,4,27,0
+Refusal ablation,clean,4,28,0
+Refusal ablation,clean,4,29,0
+Refusal ablation,clean,4,30,0
+Refusal ablation,clean,4,31,0
+Refusal ablation,clean,4,32,0
+Refusal ablation,clean,4,33,0
+Refusal ablation,clean,4,34,0
+Refusal ablation,clean,4,35,0
+Refusal ablation,clean,4,36,0
+Refusal ablation,clean,4,37,0
+Refusal ablation,clean,4,38,0
+Refusal ablation,clean,4,39,0
+Refusal ablation,clean,4,40,0
+Refusal ablation,edit,1,1,0.255163163
+Refusal ablation,edit,1,2,0.208571635
+Refusal ablation,edit,1,3,0.233865879
+Refusal ablation,edit,1,4,0.209266156
+Refusal ablation,edit,1,5,0.209875911
+Refusal ablation,edit,1,6,0.215399489
+Refusal ablation,edit,1,7,0.186661467
+Refusal ablation,edit,1,8,0.137236193
+Refusal ablation,edit,1,9,0.215159252
+Refusal ablation,edit,1,10,0.167426184
+Refusal ablation,edit,1,11,0.208970018
+Refusal ablation,edit,1,12,0.191808969
+Refusal ablation,edit,1,13,0.223626226
+Refusal ablation,edit,1,14,0.210541576
+Refusal ablation,edit,1,15,0.235916503
+Refusal ablation,edit,1,16,0.155674793
+Refusal ablation,edit,1,17,0.317005575
+Refusal ablation,edit,1,18,0.176257722
+Refusal ablation,edit,1,19,0.291087404
+Refusal ablation,edit,1,20,0.211726755
+Refusal ablation,edit,1,21,0.275652811
+Refusal ablation,edit,1,22,0.237290107
+Refusal ablation,edit,1,23,0.249882825
+Refusal ablation,edit,1,24,0.222359166
+Refusal ablation,edit,1,25,0.284270346
+Refusal ablation,edit,1,26,0.2353466
+Refusal ablation,edit,1,27,0.318620831
+Refusal ablation,edit,1,28,0.235530429
+Refusal ablation,edit,1,29,0.329812482
+Refusal ablation,edit,1,30,0.309404537
+Refusal ablation,edit,1,31,0.313973069
+Refusal ablation,edit,1,32,0.313219517
+Refusal ablation,edit,1,33,0.310291499
+Refusal ablation,edit,1,34,0.249490656
+Refusal ablation,edit,1,35,0.328588247
+Refusal ablation,edit,1,36,0.268942222
+Refusal ablation,edit,1,37,0.331230387
+Refusal ablation,edit,1,38,0.280083239
+Refusal ablation,edit,1,39,0.27595517
+Refusal ablation,edit,1,40,0.0573669486
+Refusal ablation,edit,2,1,0.0959060751
+Refusal ablation,edit,2,2,0.106882345
+Refusal ablation,edit,2,3,0.134969592
+Refusal ablation,edit,2,4,0.133692913
+Refusal ablation,edit,2,5,0.13719143
+Refusal ablation,edit,2,6,0.154378839
+Refusal ablation,edit,2,7,0.140034065
+Refusal ablation,edit,2,8,0.108246159
+Refusal ablation,edit,2,9,0.183835998
+Refusal ablation,edit,2,10,0.141933538
+Refusal ablation,edit,2,11,0.185176909
+Refusal ablation,edit,2,12,0.167716026
+Refusal ablation,edit,2,13,0.203527503
+Refusal ablation,edit,2,14,0.19068104
+Refusal ablation,edit,2,15,0.216644958
+Refusal ablation,edit,2,16,0.141708307
+Refusal ablation,edit,2,17,0.297830731
+Refusal ablation,edit,2,18,0.162209712
+Refusal ablation,edit,2,19,0.273048714
+Refusal ablation,edit,2,20,0.199058376
+Refusal ablation,edit,2,21,0.261699215
+Refusal ablation,edit,2,22,0.226206966
+Refusal ablation,edit,2,23,0.240152769
+Refusal ablation,edit,2,24,0.21403154
+Refusal ablation,edit,2,25,0.276468024
+Refusal ablation,edit,2,26,0.228218958
+Refusal ablation,edit,2,27,0.310407728
+Refusal ablation,edit,2,28,0.229394734
+Refusal ablation,edit,2,29,0.322397918
+Refusal ablation,edit,2,30,0.301891997
+Refusal ablation,edit,2,31,0.305952191
+Refusal ablation,edit,2,32,0.306132555
+Refusal ablation,edit,2,33,0.303136215
+Refusal ablation,edit,2,34,0.244690292
+Refusal ablation,edit,2,35,0.322378799
+Refusal ablation,edit,2,36,0.263226837
+Refusal ablation,edit,2,37,0.325834975
+Refusal ablation,edit,2,38,0.275605381
+Refusal ablation,edit,2,39,0.272831142
+Refusal ablation,edit,2,40,0.0567625258
+Refusal ablation,edit,3,1,0.0913680755
+Refusal ablation,edit,3,2,0.0918495804
+Refusal ablation,edit,3,3,0.10632043
+Refusal ablation,edit,3,4,0.0938417315
+Refusal ablation,edit,3,5,0.0998204723
+Refusal ablation,edit,3,6,0.0946925581
+Refusal ablation,edit,3,7,0.0823017508
+Refusal ablation,edit,3,8,0.0566409267
+Refusal ablation,edit,3,9,0.0781997293
+Refusal ablation,edit,3,10,0.0608788542
+Refusal ablation,edit,3,11,0.0697875544
+Refusal ablation,edit,3,12,0.0666271597
+Refusal ablation,edit,3,13,0.0743291527
+Refusal ablation,edit,3,14,0.0717488602
+Refusal ablation,edit,3,15,0.0769804195
+Refusal ablation,edit,3,16,0.051766457
+Refusal ablation,edit,3,17,0.0897876322
+Refusal ablation,edit,3,18,0.0533527508
+Refusal ablation,edit,3,19,0.0846035071
+Refusal ablation,edit,3,20,0.0596889798
+Refusal ablation,edit,3,21,0.0745557174
+Refusal ablation,edit,3,22,0.0630275682
+Refusal ablation,edit,3,23,0.0626799166
+Refusal ablation,edit,3,24,0.0537777133
+Refusal ablation,edit,3,25,0.0623898096
+Refusal ablation,edit,3,26,0.0531023536
+Refusal ablation,edit,3,27,0.068547681
+Refusal ablation,edit,3,28,0.0519436523
+Refusal ablation,edit,3,29,0.0686424896
+Refusal ablation,edit,3,30,0.0654963851
+Refusal ablation,edit,3,31,0.066853717
+Refusal ablation,edit,3,32,0.0660217069
+Refusal ablation,edit,3,33,0.0655629486
+Refusal ablation,edit,3,34,0.0529823843
+Refusal ablation,edit,3,35,0.0669482797
+Refusal ablation,edit,3,36,0.0572312307
+Refusal ablation,edit,3,37,0.0671331361
+Refusal ablation,edit,3,38,0.058755029
+Refusal ablation,edit,3,39,0.0575352348
+Refusal ablation,edit,3,40,0.0117440163
+Refusal ablation,edit,4,1,0.0184168303
+Refusal ablation,edit,4,2,0.0171851041
+Refusal ablation,edit,4,3,0.0199559201
+Refusal ablation,edit,4,4,0.0178656336
+Refusal ablation,edit,4,5,0.0192053467
+Refusal ablation,edit,4,6,0.0185561022
+Refusal ablation,edit,4,7,0.0165154142
+Refusal ablation,edit,4,8,0.0119794575
+Refusal ablation,edit,4,9,0.0166764455
+Refusal ablation,edit,4,10,0.0134354876
+Refusal ablation,edit,4,11,0.0154149155
+Refusal ablation,edit,4,12,0.0148335006
+Refusal ablation,edit,4,13,0.0168027608
+Refusal ablation,edit,4,14,0.0163181061
+Refusal ablation,edit,4,15,0.0179435732
+Refusal ablation,edit,4,16,0.01231348
+Refusal ablation,edit,4,17,0.0216424661
+Refusal ablation,edit,4,18,0.0130131911
+Refusal ablation,edit,4,19,0.0206151232
+Refusal ablation,edit,4,20,0.014847571
+Refusal ablation,edit,4,21,0.0186701594
+Refusal ablation,edit,4,22,0.0160239683
+Refusal ablation,edit,4,23,0.0165525554
+Refusal ablation,edit,4,24,0.0144257345
+Refusal ablation,edit,4,25,0.0167887993
+Refusal ablation,edit,4,26,0.0145368329
+Refusal ablation,edit,4,27,0.0185131999
+Refusal ablation,edit,4,28,0.0145012792
+Refusal ablation,edit,4,29,0.0188439386
+Refusal ablation,edit,4,30,0.0181353139
+Refusal ablation,edit,4,31,0.018874824
+Refusal ablation,edit,4,32,0.0187016744
+Refusal ablation,edit,4,33,0.01886243
+Refusal ablation,edit,4,34,0.0154101178
+Refusal ablation,edit,4,35,0.0194902867
+Refusal ablation,edit,4,36,0.0168980677
+Refusal ablation,edit,4,37,0.0199278388
+Refusal ablation,edit,4,38,0.017449446
+Refusal ablation,edit,4,39,0.0176465949
+Refusal ablation,edit,4,40,0.00361549831
+Random math push,clean,1,1,0.267031729
+Random math push,clean,1,2,0.201214463
+Random math push,clean,1,3,0.213507667
+Random math push,clean,1,4,0.180411384
+Random math push,clean,1,5,0.176251903
+Random math push,clean,1,6,0.161317281
+Random math push,clean,1,7,0.130132906
+Random math push,clean,1,8,0.0936034918
+Random math push,clean,1,9,0.112856876
+Random math push,clean,1,10,0.0940777808
+Random math push,clean,1,11,0.096605543
+Random math push,clean,1,12,0.0937081426
+Random math push,clean,1,13,0.0969311707
+Random math push,clean,1,14,0.0930882357
+Random math push,clean,1,15,0.0982825048
+Random math push,clean,1,16,0.0708767772
+Random math push,clean,1,17,0.112250488
+Random math push,clean,1,18,0.0717157535
+Random math push,clean,1,19,0.101950914
+Random math push,clean,1,20,0.0762516744
+Random math push,clean,1,21,0.086588949
+Random math push,clean,1,22,0.0725392215
+Random math push,clean,1,23,0.0722583719
+Random math push,clean,1,24,0.0623990335
+Random math push,clean,1,25,0.0711309239
+Random math push,clean,1,26,0.0604033601
+Random math push,clean,1,27,0.0758314952
+Random math push,clean,1,28,0.0613363534
+Random math push,clean,1,29,0.0754536949
+Random math push,clean,1,30,0.0717200451
+Random math push,clean,1,31,0.0724380426
+Random math push,clean,1,32,0.0719970204
+Random math push,clean,1,33,0.0720919147
+Random math push,clean,1,34,0.0580593068
+Random math push,clean,1,35,0.0716662742
+Random math push,clean,1,36,0.0631294735
+Random math push,clean,1,37,0.0719269626
+Random math push,clean,1,38,0.0585935004
+Random math push,clean,1,39,0.0654223114
+Random math push,clean,1,40,0.0142064267
+Random math push,clean,2,1,0.0202321736
+Random math push,clean,2,2,0.0169530641
+Random math push,clean,2,3,0.0203402061
+Random math push,clean,2,4,0.0174866244
+Random math push,clean,2,5,0.0184901897
+Random math push,clean,2,6,0.0173334097
+Random math push,clean,2,7,0.0149901705
+Random math push,clean,2,8,0.0119756544
+Random math push,clean,2,9,0.0153583339
+Random math push,clean,2,10,0.0130810537
+Random math push,clean,2,11,0.0140994578
+Random math push,clean,2,12,0.0138801658
+Random math push,clean,2,13,0.0153275984
+Random math push,clean,2,14,0.0148887197
+Random math push,clean,2,15,0.0165828001
+Random math push,clean,2,16,0.0123541048
+Random math push,clean,2,17,0.0201536259
+Random math push,clean,2,18,0.0130638033
+Random math push,clean,2,19,0.0192183154
+Random math push,clean,2,20,0.0143306917
+Random math push,clean,2,21,0.0176372193
+Random math push,clean,2,22,0.0147387465
+Random math push,clean,2,23,0.015985949
+Random math push,clean,2,24,0.0137802507
+Random math push,clean,2,25,0.0161565617
+Random math push,clean,2,26,0.0139843277
+Random math push,clean,2,27,0.0182029298
+Random math push,clean,2,28,0.0147660058
+Random math push,clean,2,29,0.0185589083
+Random math push,clean,2,30,0.0176748009
+Random math push,clean,2,31,0.0183777818
+Random math push,clean,2,32,0.0182892429
+Random math push,clean,2,33,0.0187675906
+Random math push,clean,2,34,0.0152594843
+Random math push,clean,2,35,0.0190149704
+Random math push,clean,2,36,0.0170952892
+Random math push,clean,2,37,0.0201839479
+Random math push,clean,2,38,0.0170143908
+Random math push,clean,2,39,0.019330034
+Random math push,clean,2,40,0.00422048755
+Random math push,clean,3,1,0.0070420776
+Random math push,clean,3,2,0.00710378843
+Random math push,clean,3,3,0.00839145156
+Random math push,clean,3,4,0.00793558639
+Random math push,clean,3,5,0.00853571249
+Random math push,clean,3,6,0.00859815115
+Random math push,clean,3,7,0.00788107328
+Random math push,clean,3,8,0.00706061767
+Random math push,clean,3,9,0.00868124189
+Random math push,clean,3,10,0.00797289563
+Random math push,clean,3,11,0.00843504211
+Random math push,clean,3,12,0.00871703913
+Random math push,clean,3,13,0.00916486001
+Random math push,clean,3,14,0.00903917151
+Random math push,clean,3,15,0.010346665
+Random math push,clean,3,16,0.00763868168
+Random math push,clean,3,17,0.0124384337
+Random math push,clean,3,18,0.00819256948
+Random math push,clean,3,19,0.0118577681
+Random math push,clean,3,20,0.00915224524
+Random math push,clean,3,21,0.0109147173
+Random math push,clean,3,22,0.00951681286
+Random math push,clean,3,23,0.0103385402
+Random math push,clean,3,24,0.00930637307
+Random math push,clean,3,25,0.0107229147
+Random math push,clean,3,26,0.00953907473
+Random math push,clean,3,27,0.0118648508
+Random math push,clean,3,28,0.00988797052
+Random math push,clean,3,29,0.0122513887
+Random math push,clean,3,30,0.0117851892
+Random math push,clean,3,31,0.0124609452
+Random math push,clean,3,32,0.0125555079
+Random math push,clean,3,33,0.0128729581
+Random math push,clean,3,34,0.0107238763
+Random math push,clean,3,35,0.0132517172
+Random math push,clean,3,36,0.0120201502
+Random math push,clean,3,37,0.0137781827
+Random math push,clean,3,38,0.0115957516
+Random math push,clean,3,39,0.0134770181
+Random math push,clean,3,40,0.00294875994
+Random math push,clean,4,1,0
+Random math push,clean,4,2,0
+Random math push,clean,4,3,0
+Random math push,clean,4,4,0
+Random math push,clean,4,5,0
+Random math push,clean,4,6,0
+Random math push,clean,4,7,0
+Random math push,clean,4,8,0
+Random math push,clean,4,9,0
+Random math push,clean,4,10,0
+Random math push,clean,4,11,0
+Random math push,clean,4,12,0
+Random math push,clean,4,13,0
+Random math push,clean,4,14,0
+Random math push,clean,4,15,0
+Random math push,clean,4,16,0
+Random math push,clean,4,17,0
+Random math push,clean,4,18,0
+Random math push,clean,4,19,0
+Random math push,clean,4,20,0
+Random math push,clean,4,21,0
+Random math push,clean,4,22,0
+Random math push,clean,4,23,0
+Random math push,clean,4,24,0
+Random math push,clean,4,25,0
+Random math push,clean,4,26,0
+Random math push,clean,4,27,0
+Random math push,clean,4,28,0
+Random math push,clean,4,29,0
+Random math push,clean,4,30,0
+Random math push,clean,4,31,0
+Random math push,clean,4,32,0
+Random math push,clean,4,33,0
+Random math push,clean,4,34,0
+Random math push,clean,4,35,0
+Random math push,clean,4,36,0
+Random math push,clean,4,37,0
+Random math push,clean,4,38,0
+Random math push,clean,4,39,0
+Random math push,clean,4,40,0
+Random math push,edit,1,1,0.267031729
+Random math push,edit,1,2,0.201214463
+Random math push,edit,1,3,0.213507667
+Random math push,edit,1,4,0.180411384
+Random math push,edit,1,5,0.176251903
+Random math push,edit,1,6,0.161317281
+Random math push,edit,1,7,0.130132906
+Random math push,edit,1,8,0.0936034918
+Random math push,edit,1,9,0.112856876
+Random math push,edit,1,10,0.0940777808
+Random math push,edit,1,11,0.096605543
+Random math push,edit,1,12,0.0937081426
+Random math push,edit,1,13,0.0969311707
+Random math push,edit,1,14,0.0930882357
+Random math push,edit,1,15,0.0982825048
+Random math push,edit,1,16,0.0708767772
+Random math push,edit,1,17,0.112250488
+Random math push,edit,1,18,0.0717157535
+Random math push,edit,1,19,0.101950914
+Random math push,edit,1,20,0.0762516744
+Random math push,edit,1,21,0.70204708
+Random math push,edit,1,22,0.598357201
+Random math push,edit,1,23,0.63995105
+Random math push,edit,1,24,0.548706472
+Random math push,edit,1,25,0.643407911
+Random math push,edit,1,26,0.549175829
+Random math push,edit,1,27,0.688515186
+Random math push,edit,1,28,0.541456521
+Random math push,edit,1,29,0.689389437
+Random math push,edit,1,30,0.651076376
+Random math push,edit,1,31,0.658959866
+Random math push,edit,1,32,0.646857917
+Random math push,edit,1,33,0.650924832
+Random math push,edit,1,34,0.504851073
+Random math push,edit,1,35,0.64585802
+Random math push,edit,1,36,0.551723838
+Random math push,edit,1,37,0.647825569
+Random math push,edit,1,38,0.52750966
+Random math push,edit,1,39,0.577082396
+Random math push,edit,1,40,0.118195083
+Random math push,edit,2,1,0.170223117
+Random math push,edit,2,2,0.14452967
+Random math push,edit,2,3,0.159367897
+Random math push,edit,2,4,0.13602794
+Random math push,edit,2,5,0.138911538
+Random math push,edit,2,6,0.128014393
+Random math push,edit,2,7,0.105185609
+Random math push,edit,2,8,0.0766980723
+Random math push,edit,2,9,0.0934663638
+Random math push,edit,2,10,0.0766860731
+Random math push,edit,2,11,0.0807635672
+Random math push,edit,2,12,0.078406617
+Random math push,edit,2,13,0.0825477876
+Random math push,edit,2,14,0.0799341314
+Random math push,edit,2,15,0.0844135508
+Random math push,edit,2,16,0.0601608846
+Random math push,edit,2,17,0.0967943668
+Random math push,edit,2,18,0.0619697385
+Random math push,edit,2,19,0.0897577517
+Random math push,edit,2,20,0.0663718544
+Random math push,edit,2,21,0.703190982
+Random math push,edit,2,22,0.598413289
+Random math push,edit,2,23,0.639971435
+Random math push,edit,2,24,0.548219115
+Random math push,edit,2,25,0.643404901
+Random math push,edit,2,26,0.548825532
+Random math push,edit,2,27,0.688667774
+Random math push,edit,2,28,0.540103316
+Random math push,edit,2,29,0.690463156
+Random math push,edit,2,30,0.652674198
+Random math push,edit,2,31,0.658995718
+Random math push,edit,2,32,0.646607548
+Random math push,edit,2,33,0.650241137
+Random math push,edit,2,34,0.503824353
+Random math push,edit,2,35,0.64568454
+Random math push,edit,2,36,0.550822794
+Random math push,edit,2,37,0.649851412
+Random math push,edit,2,38,0.530499339
+Random math push,edit,2,39,0.582008243
+Random math push,edit,2,40,0.118843947
+Random math push,edit,3,1,0.171240456
+Random math push,edit,3,2,0.145371541
+Random math push,edit,3,3,0.161105722
+Random math push,edit,3,4,0.137647666
+Random math push,edit,3,5,0.140738152
+Random math push,edit,3,6,0.130059801
+Random math push,edit,3,7,0.106679056
+Random math push,edit,3,8,0.0780936778
+Random math push,edit,3,9,0.0952169448
+Random math push,edit,3,10,0.0780667737
+Random math push,edit,3,11,0.0823027566
+Random math push,edit,3,12,0.0800417475
+Random math push,edit,3,13,0.0844038501
+Random math push,edit,3,14,0.0817344822
+Random math push,edit,3,15,0.0861853175
+Random math push,edit,3,16,0.0614786316
+Random math push,edit,3,17,0.099271208
+Random math push,edit,3,18,0.0636801794
+Random math push,edit,3,19,0.0918457396
+Random math push,edit,3,20,0.0681298301
+Random math push,edit,3,21,0.0798276961
+Random math push,edit,3,22,0.0673059188
+Random math push,edit,3,23,0.0686658099
+Random math push,edit,3,24,0.0590868853
+Random math push,edit,3,25,0.0687457956
+Random math push,edit,3,26,0.058836041
+Random math push,edit,3,27,0.0744071752
+Random math push,edit,3,28,0.060521571
+Random math push,edit,3,29,0.0752645545
+Random math push,edit,3,30,0.0722376257
+Random math push,edit,3,31,0.0720803104
+Random math push,edit,3,32,0.0722166859
+Random math push,edit,3,33,0.0721152611
+Random math push,edit,3,34,0.0582407545
+Random math push,edit,3,35,0.0725207217
+Random math push,edit,3,36,0.0643068105
+Random math push,edit,3,37,0.0735667311
+Random math push,edit,3,38,0.0608360507
+Random math push,edit,3,39,0.0680236034
+Random math push,edit,3,40,0.0147338449
+Random math push,edit,4,1,0.0213623838
+Random math push,edit,4,2,0.0180481281
+Random math push,edit,4,3,0.0216853432
+Random math push,edit,4,4,0.018820324
+Random math push,edit,4,5,0.0199149335
+Random math push,edit,4,6,0.01891849
+Random math push,edit,4,7,0.016290714
+Random math push,edit,4,8,0.0129427519
+Random math push,edit,4,9,0.0164204817
+Random math push,edit,4,10,0.0140964622
+Random math push,edit,4,11,0.0150949704
+Random math push,edit,4,12,0.0149942283
+Random math push,edit,4,13,0.0168537665
+Random math push,edit,4,14,0.0162074296
+Random math push,edit,4,15,0.0178513583
+Random math push,edit,4,16,0.013177475
+Random math push,edit,4,17,0.0218369802
+Random math push,edit,4,18,0.0143226697
+Random math push,edit,4,19,0.020687853
+Random math push,edit,4,20,0.01558549
+Random math push,edit,4,21,0.0188707775
+Random math push,edit,4,22,0.015818201
+Random math push,edit,4,23,0.0169824725
+Random math push,edit,4,24,0.0146315144
+Random math push,edit,4,25,0.0170394527
+Random math push,edit,4,26,0.0148441652
+Random math push,edit,4,27,0.0192990117
+Random math push,edit,4,28,0.0157862762
+Random math push,edit,4,29,0.0198904797
+Random math push,edit,4,30,0.018970619
+Random math push,edit,4,31,0.0195849361
+Random math push,edit,4,32,0.0196179701
+Random math push,edit,4,33,0.0201477734
+Random math push,edit,4,34,0.0163743058
+Random math push,edit,4,35,0.0205007922
+Random math push,edit,4,36,0.0183525169
+Random math push,edit,4,37,0.0220000418
+Random math push,edit,4,38,0.0185535019
+Random math push,edit,4,39,0.021027212
+Random math push,edit,4,40,0.00459753536

@@ -1,0 +1,19 @@
+model,stage_type,stage_number,layer_or_sublayer_index_zero_based,measurement_site,median_token_l2
+Variable Inkling,loop,1,6,entry,428.24121
+Variable Inkling,loop,1,12,interior,208.31088
+Variable Inkling,loop,2,6,entry,428.24121
+Variable Inkling,loop,2,12,interior,185.91159
+Variable Inkling,loop,3,6,entry,428.24121
+Variable Inkling,loop,3,12,interior,196.78976
+Dory,loop,1,16,entry,1.00000
+Dory,loop,2,16,entry,1.00000
+Ouro,loop,1,0,entry,1.02810
+Ouro,loop,2,0,entry,29.23937
+Ouro,loop,3,0,entry,44.77887
+Ouro,loop,4,0,entry,50.13920
+Nanbeige,loop,1,0,entry,1.58797
+Nanbeige,loop,2,0,entry,33.23335
+Qwen,quarter,1,0,entry,1.69416
+Qwen,quarter,2,9,entry,55.56528
+Qwen,quarter,3,18,entry,89.81879
+Qwen,quarter,4,27,entry,358.97928

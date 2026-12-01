@@ -1,0 +1,9 @@
+model,source,entry_from,entry_to,clean_relative_movement_pct,relative_input_kick,random_starts,relative_gain_mean
+NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16,contr_nosink_loops6,1,2,72.858644,0.020000,4,0.173085
+NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16,contr_nosink_loops6,2,3,1.047907,0.020000,4,0.172505
+NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16,contr_nosink_loops6,3,4,0.348732,0.020000,4,0.160752
+NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16,contr_nosink_loops6,4,5,0.264355,0.020000,4,0.159284
+NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16,contr_nosink_loops6,5,6,0.255804,0.020000,4,0.156810
+Ouro-1.4B-Thinking,contr_nosink,1,2,4075.585556,0.020000,4,1.164007
+Ouro-1.4B-Thinking,contr_nosink,2,3,67.797714,0.020000,4,4.737593
+Ouro-1.4B-Thinking,contr_nosink,3,4,32.871702,0.020000,4,1.667519

@@ -1,0 +1,16 @@
+.venv/
+.venv-inkling/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.env
+.env.*
+*.safetensors
+*.pt
+*.pth
+*.log
+.DS_Store
+# run data and temp files (may be symlinks to bulk storage)
+/data
+/scratch
