@@ -61,7 +61,7 @@ Correspondence: amishr24@jhu.edu
   title  = {Looped models can self-correct},
   year   = {2026},
   month  = nov,
-  url    = {https://do-looped-models-self-correct.aamixsh.chatgpt.site/}
+  url    = {https://loop-self-correct.aamixsh.chatgpt.site/}
 }
 ```
 
